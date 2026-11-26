@@ -1,0 +1,5 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-f', 'Dockerfile.upload', '-t', 'southamerica-east1-docker.pkg.dev/project-64199f75-3d31-49dd-bef/cloud-run-source-deploy/logbattlefront/logbattle-upload', '.']
+images:
+  - 'southamerica-east1-docker.pkg.dev/project-64199f75-3d31-49dd-bef/cloud-run-source-deploy/logbattlefront/logbattle-upload'

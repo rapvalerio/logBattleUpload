@@ -1,0 +1,14 @@
+{
+  "name": "logbattle-upload",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node upload-server.js",
+    "test": "node --test scripts/battle-store.test.mjs"
+  },
+  "dependencies": {
+    "@google-cloud/datastore": "^9.2.0",
+    "express": "^4.21.2"
+  }
+}
